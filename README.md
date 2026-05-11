@@ -29,12 +29,6 @@ Mac / iOS / watchOS 全栈开发 · 量化交易 · AI Agent
 
 ---
 
-### 📊 GitHub Stats
-
-![kyatai's GitHub stats](https://github-readme-stats.vercel.app/api?username=kyatai&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)
-
----
-
 <div align="center">
 <i>完全 Vibe Coding 🎵</i>
 </div>
